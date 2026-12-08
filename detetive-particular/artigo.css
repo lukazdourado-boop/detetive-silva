@@ -62,3 +62,19 @@ body.pagina-artigo .rodape .marca-texto { color: var(--texto); }
   body.pagina-artigo .menu a:not(.menu-cta) { color: var(--texto); }
 }
 .pagina-artigo .artigo p, .pagina-artigo .artigo li { font-size: 18px; line-height: 1.8; }
+
+/* ── Artigos: "Leia também" e página de artigos ─────────────────────────── */
+.relacionados { margin: 48px 0 28px; }
+.relacionados strong { display: block; font-family: var(--fonte-titulo); font-weight: 400; font-size: 26px; margin-bottom: 14px; }
+.relacionados ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; }
+.relacionados li { display: grid; gap: 2px; }
+.relacionados li a { font-weight: 600; text-decoration: none; }
+.relacionados li a:hover { text-decoration: underline; }
+.relacionados li span { font-size: 15px !important; line-height: 1.5 !important; color: #4a423a; }
+.lista-artigos { list-style: none; padding: 0 !important; margin: 0; display: grid !important; gap: 18px !important; }
+.lista-artigos .card-artigo { padding: 0; }
+.lista-artigos .card-artigo a { display: grid; gap: 6px; padding: 22px 24px; text-decoration: none; color: inherit !important; }
+.lista-artigos .card-artigo strong { font-family: var(--fonte-titulo); font-weight: 400 !important; font-size: clamp(22px, 2.6vw, 28px); line-height: 1.15; color: var(--texto); }
+.lista-artigos .card-artigo span { font-size: 16px; line-height: 1.55; color: #4a423a; }
+.lista-artigos .card-artigo a:hover strong { color: var(--acento); }
+.lista-artigos li::marker { content: ""; }
